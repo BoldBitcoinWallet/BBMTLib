@@ -1,7 +1,7 @@
 package tss
 
 import (
-	ecdsaKeygen "github.com/bnb-chain/tss-lib/v2/ecdsa/keygen"
+	ecdsaKeygen "github.com/bnb-chain/tss-lib/v3/ecdsa/keygen"
 )
 
 type Service interface {
